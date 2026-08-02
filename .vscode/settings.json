@@ -3,6 +3,9 @@
         "bivariate",
         "delaxes",
         "kaggle",
-        "preds"
+        "missingno",
+        "mnso",
+        "preds",
+        "proba"
     ]
 }
